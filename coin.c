@@ -4,6 +4,12 @@
 
 int main() {
     int heads = 0, tails = 0;
+    char name[100];
+
+    printf("Who are you?\n> ");
+    scanf("%s", name);
+    printf("Hello, %s!\n", name);
+
     srand(time(NULL));
 
     printf("Tossing a coin...\n");
